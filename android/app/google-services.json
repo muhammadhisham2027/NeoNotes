@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "312103407712",
+    "project_id": "my-notes-app-e2d48",
+    "storage_bucket": "my-notes-app-e2d48.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:312103407712:android:e09e8d1c836055ee43b305",
+        "android_client_info": {
+          "package_name": "com.example.my_notes_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "312103407712-9p3nrkdhb5bd0vt65ma367ldejs7054q.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.my_notes_app",
+            "certificate_hash": "ac24d10d6059b392a62f6a5f735c60edc8e7b218"
+          }
+        },
+        {
+          "client_id": "312103407712-54jfi1o6hp2ifmr9eddnsfscl92aa4ar.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC2lH7bM_ozqS_jPiy2RcCdYm29DBxV3ik"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "312103407712-54jfi1o6hp2ifmr9eddnsfscl92aa4ar.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
