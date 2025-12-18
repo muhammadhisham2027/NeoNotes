@@ -1,5 +1,6 @@
-# my_notes_app
-
+# NeoNotes
+this app will help you record and organize your thoughts, ideas, lists..etc
+it's my first app :)
 A new Flutter project.
 
 ## Getting Started
