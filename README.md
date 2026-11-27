@@ -1,17 +1,6 @@
 # NeoNotes
-this app will help you record and organize your thoughts, ideas, lists..etc
-it's my first app :)
-A new Flutter project.
 
-## Getting Started
+A note taking app to record and organize your thoughts, ideas and lists.
+It's my first working app :)
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Built with Flutter.
